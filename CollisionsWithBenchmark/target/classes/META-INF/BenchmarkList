@@ -1,0 +1,2 @@
+JMH S 30 edu.ktu.ds.lab3.demo.Benchmark S 65 edu.ktu.ds.lab3.demo.jmh_generated.Benchmark_addInMyQueue_jmhTest S 12 addInMyQueue S 11 AverageTime E A 1 1 1 E E T 3 1 s E E T 3 1 s E E E E E E E M 1 12 elementCount 1 8 xAAMAADA U 12 MICROSECONDS E E 
+JMH S 30 edu.ktu.ds.lab3.demo.Benchmark S 71 edu.ktu.ds.lab3.demo.jmh_generated.Benchmark_addInPriorityQueue_jmhTest S 18 addInPriorityQueue S 11 AverageTime E A 1 1 1 E E T 3 1 s E E T 3 1 s E E E E E E E M 1 12 elementCount 1 8 xAAMAADA U 12 MICROSECONDS E E 
